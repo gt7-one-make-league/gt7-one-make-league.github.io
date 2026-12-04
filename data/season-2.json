@@ -99,9 +99,30 @@
 			"date": "2026-12-03",
 			"car": "S-2000 Amuse",
 			"races": [
-				{"track": "Autodrome Lago Maggiore"},
-				{"track": "Grand Valley Reverse"},
-				{"track": "Circuit de Sainte-Croix A"}
+				{
+					"track": "Autodrome Lago Maggiore",
+					"result": {
+						"finish": ["Deco_Dawg2", "Browilson", "pglewis13", "Rollin-_-Stoney", "M-A-R-T_76", "slocussvt", "theramjet53", "Lilru_21", "yolkedup"],
+						"dnf": ["yolkedup"],
+						"fastestLap": {"driver": "Rollin-_-Stoney", "time": "1:58.832"}
+					}
+				},
+				{
+					"track": "Grand Valley Reverse",
+					"result": {
+						"finish": ["Eddiewo", "Browilson", "slocussvt", "Deco_Dawg2", "pglewis13", "Rollin-_-Stoney", "theramjet53", "M-A-R-T_76"],
+						"dnf": ["M-A-R-T_76"],
+						"fastestLap": {"driver": "Eddiewo", "time": "1:48.184"}
+					}
+				},
+				{
+					"track": "Circuit de Sainte-Croix A",
+					"result": {
+						"finish": ["Eddiewo", "Browilson", "Rollin-_-Stoney", "slocussvt", "pglewis13", "Deco_Dawg2", "theramjet53"],
+						"dnf": [],
+						"fastestLap": {"driver": "Eddiewo", "time": "3:01.032"}
+					}
+				}
 			]
 		},
 		{
