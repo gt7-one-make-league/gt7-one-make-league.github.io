@@ -129,9 +129,30 @@
 			"date": "2026-12-10",
 			"car": "GR4 Nissan GTR",
 			"races": [
-				{"track": "Yas Marina Circuit"},
-				{"track": "Circuit de Spa-Francorchamps"},
-				{"track": "Circuit de Barcelona-Catalunya GP Layout No Chicane"}
+				{
+					"track": "Yas Marina Circuit",
+					"result": {
+						"finish": ["Eddiewo", "Browilson", "slocussvt", "OVC-94", "Rollin-_-Stoney", "pglewis13", "Deco_Dawg2", "ConcealedCarry76", "theramjet53"],
+						"dnf": [],
+						"fastestLap": {"driver": "OVC-94", "time": "2:03.815"}
+					}
+				},
+				{
+					"track": "Circuit de Spa-Francorchamps",
+					"result": {
+						"finish": ["Eddiewo", "Deco_Dawg2", "Browilson", "slocussvt", "Rollin-_-Stoney", "ConcealedCarry76", "OVC-94", "pglewis13", "theramjet53"],
+						"dnf": ["theramjet53"],
+						"fastestLap": {"driver": "Eddiewo", "time": "2:31.751"}
+					}
+				},
+				{
+					"track": "Autumn Ring",
+					"result": {
+						"finish": ["Eddiewo", "Deco_Dawg2", "Browilson", "slocussvt", "pglewis13", "ConcealedCarry76", "Rollin-_-Stoney", "CARLOS_ARIEL", "OVC-94"],
+						"dnf": ["CARLOS_ARIEL", "OVC-94"],
+						"fastestLap": {"driver": "Eddiewo", "time": "1:17.425"}
+					}
+				}
 			]
 		},
 		{
